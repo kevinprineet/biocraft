@@ -1,0 +1,6 @@
+/vendor/
+/dompdf/
+/uploads/*
+!/uploads/.htaccess
+config/database.php
+.vscode/
